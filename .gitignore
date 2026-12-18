@@ -19,3 +19,9 @@ analysis/
 .venv/
 venv/
 venv2/
+
+# Local databases, vector stores, logs, and reports
+data/books.db
+data/vector_store/
+logs/
+BookFinder.pdf
